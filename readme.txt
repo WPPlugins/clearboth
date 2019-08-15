@@ -1,10 +1,10 @@
 === Plugin Name ===
 Contributors: nabtron
-Donate link: http://nabtron.com/clearboth/
+Donate link: https://nabtron.com/clearboth/
 Tags: clear, both, clearboth, wordpress, post, remove, float, floating, alignment, left, right
 Requires at least: 4.2
-Tested up to: 5.0
-Stable tag: 1.0.3.2
+Tested up to: 5.2.2
+Stable tag: 1.0.3.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,9 @@ By Simply typing [clearboth] in your content wherever you want <br style="clear:
 2. Clearboth output on frontend
 
 == Changelog ==
+
+= 1.0.3.3 =
+* Confirmed WordPress 5.2.2 compatibility
 
 = 1.0.3.2 =
 * Confirmed WordPress 5.0 compatibility
