@@ -3,8 +3,8 @@ Contributors: nabtron
 Donate link: https://nabtron.com/clearboth/
 Tags: clear, both, clearboth, wordpress, post, remove, float, floating, alignment, left, right, css, shortcode
 Requires at least: 4.2
-Tested up to: 5.5.3
-Stable tag: 1.0.3.5
+Tested up to: 5.8.1
+Stable tag: 1.0.3.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,6 +39,9 @@ By Simply typing [clearboth] in your content wherever you want <br style="clear:
 
 == Changelog ==
 
+= 1.0.3.6 =
+* Confirmed WordPress 5.8.1 compatibility
+
 = 1.0.3.5 =
 * Confirmed WordPress 5.5.3 compatibility
 
@@ -68,5 +71,5 @@ By Simply typing [clearboth] in your content wherever you want <br style="clear:
 
 == Upgrade Notice ==
 
-= 1.0.3.5 =
-Confirmed WordPress 5.5.3 compatibility
+= 1.0.3.6 =
+Confirmed WordPress 5.8.1 compatibility
