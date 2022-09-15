@@ -3,11 +3,11 @@
 Plugin Name: ClearBoth
 Plugin URI: https://nabtron.com/clearboth/
 Description: Add linebreak with css style <strong>clear:both</strong> from wordpress editor using shortcode: <strong>[clearboth]</strong> in your post or page.
-Version: 1.0.3.6
+Version: 1.0.4
 Author: Nabtron
 Author URI: https://nabtron.com/
 Min WP Version: 4.2
-Max WP Version: 5.8.1
+Max WP Version: 6.0.2
 */
 
 class nabclearboth_main
