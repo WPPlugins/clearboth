@@ -3,8 +3,8 @@ Contributors: nabtron
 Donate link: https://nabtron.com/clearboth/
 Tags: clear, clearboth, post, css, shortcode
 Requires at least: 4.2
-Tested up to: 6.4.3
-Stable tag: 1.0.5
+Tested up to: 7.2
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ Add clear both via line break or div using shortcode in your post or page plugin
 
 By Simply typing <strong>[clearboth]</strong> in your content while editing or creating a post or page, wherever you want <strong><code>&lt;br style="clear:both"; /&gt;</code></strong> to appear.
 
-You will not see a linebreak on the backend while you're writing, but you can preview your article or post to see how it works. 
+You will not see a linebreak on the backend while you're writing, but you can preview your article or post to see how it works.
 
 Check the screenshots of this plugin to get a better idea.
 
@@ -38,6 +38,9 @@ By Simply typing [clearboth] in your content wherever you want <br style="clear:
 2. Clearboth output on frontend
 
 == Changelog ==
+
+= 1.0.6 =
+* Confirmed WordPress 6.7.1 compatibility
 
 = 1.0.5 =
 * Confirmed WordPress 6.4.3 compatibility
@@ -77,5 +80,5 @@ By Simply typing [clearboth] in your content wherever you want <br style="clear:
 
 == Upgrade Notice ==
 
-= 1.0.5 =
-Confirmed WordPress 6.4.3 compatibility
+= 1.0.6 =
+Confirmed WordPress 6.7.1 compatibility
